@@ -4,9 +4,9 @@ Here you will find a tutorial in building a simple React ERC20 Wallet from scrat
 
 ***
 
-**Steps**
+## **Steps**
 
-**Author**
+## **Author**
 - Tejas Nikumbh
   - Email: tejnikumbh@gmail.com
   - Skype: tjnikumbh
