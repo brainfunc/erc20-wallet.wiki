@@ -1,6 +1,6 @@
 # Welcome to the erc20-wallet wiki!
 
-Here you will find a tutorial in building a simple React ERC20 Wallet from scratch
+Here you will find a tutorial in building a simple React ERC20 Wallet from scratch.
 
 ***
 
