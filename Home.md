@@ -4,4 +4,4 @@ Welcome to the React ERC20 Wallet Project Wiki. Here you will find a tutorial in
 
 ## Contents
 - [Home](https://github.com/brainfunc/erc20-wallet/wiki/Home)
-- [Tutoria]l(https://github.com/brainfunc/erc20-wallet/wiki/Tutorial)
+- [Tutoria](https://github.com/brainfunc/erc20-wallet/wiki/Tutorial)
